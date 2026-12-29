@@ -21,7 +21,7 @@ I bridge the gap between technical execution and business efficiency. Instead of
 ### 🚀 Highlighted Production Releases
 
 * ⚡ **[SYSTEM_LIMIT_](https://github.com/szymon-gabriel/system-limit)** – Cyberpunk habit tracker built as a PWA and compiled into a native Android app via Capacitor ([Live Web Demo](https://szymon-gabriel.github.io/system-limit)).
-* 🌐 **[Developer Portfolio](https://szymon-gabriel.github.io/)** – Interactive showcase hub featuring smooth multi-language (i18n) architecture and custom UI components.
+* 🌐 **[Developer Portfolio]([https://szymon-gabriel.github.io/](https://github.com/szymon-gabriel/portfolio))** – Interactive showcase hub featuring smooth multi-language (i18n) architecture and custom UI components.
 * 🧩 **[Smart Queue Plugin](https://github.com/szymon-gabriel/smart-queue-plugin)** – Production-ready browser utility featuring a live conditional notification system.
 * 📈 **[Call Status Manager](https://github.com/szymon-gabriel/call-status-manager)** – Automated browser interface processing raw client-side binary Excel documents.
 * 💼 **[idde.studio](https://idde.studio)** – End-to-end deployment of a custom, fully responsive business card website built from scratch.
