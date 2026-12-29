@@ -1,4 +1,4 @@
-# Hi there, I'm Szymon Wojciechowski! 👾
+# Hi there, I'm Szymon Wykrota! 👾
 
 A results-driven **Creative Developer & Business Process Automation Specialist** focused on engineering high-performance web applications, native cross-platform mobile tools, custom browser extensions, and workflow optimization systems.
 
@@ -30,5 +30,5 @@ I bridge the gap between technical execution and business efficiency. Instead of
 
 ### 📬 Let's Connect
 
-* 💼 **LinkedIn:** [szymon-gabriel-wojciechowski](https://www.linkedin.com/in/szymon-gabriel-wojciechowski/)
+* 💼 **LinkedIn:** [szymon-gabriel-wykrota](https://www.linkedin.com/in/szymon-gabriel-wykrota/)
 * 📧 **Email:** [contact.szymon.gabriel@gmail.com](mailto:contact.szymon.gabriel@gmail.com)
